@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "G  ",
+    "GSG",
+    "GGG"
+  ],
+  "key": {
+
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+
+    "S": {
+      "item": "minecraft:saddle"
+    }
+  },
+  "result": {
+    "id": "minecraft:golden_horse_armor",
+    "count": 1
+  }
+}
